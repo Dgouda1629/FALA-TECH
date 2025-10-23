@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "peppy-breaker-475305-d8",
+  "private_key_id": "3f89bc0ec3d292bb26211a5c5196263f2c265423",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDncXuuY6MzuUkr\nh2yPSUZ5aP0UdYhThKSD+SkhS7nKPs0OE02Xqkj7wEw0yHy2URNLn/dv2Jh+Bylx\nOVHPCHpB8wZrynNqkcSromACL1fsg3EnK7W7zVL6QXPmEMKHGM+vOkogWFMTJAea\nwpNjDdDJeDspkYl5AaL62RM+MODm+W6A6alQMI1x0Fnw7ljKlG6AXeI3OTeIQeiF\n89mydp+6UYHBI+W8V5MIKIhjb5MS1FWWfnLJYGywUqho3I9DCFycCP/B7JermE3S\nMxJDD4mSzm+Pv19DJxxfJixDqvlyQaIj0C8imXxDcI+awlEWTjfZMw+woxP+GhQ2\nX60RDkXnAgMBAAECggEAFqYy6dqDVqT7xaA/nfgYRvpgxfdIi4/P/8BK56C/Ak1K\nCOYXsk9uTADCFGpIVhkyD7UMZGwoZDD0O8nVuTKFsF2Fk9fgmp3ARuGhjqUucA1e\n7evnoYTS6X2tR2b9enYRoP7N0UODgbyFZ/5BqTBpbcXv2D4PW4Gu/uhuaygiYkf4\nBap+AqqSXOEjpTWPiMyfp8yWLdZW1EB4q1NUGWD+x8CG+0rVWqUtGh5cR8437Hjc\nxyNMzW+OCXDwKMhN6L+1KMy/FXjUKEk9SizomKvy6cNyfSSYEuHpimuWqUfPIsdj\n82zgH1fPsqLJH4izrac0R6pdcjjbXetgOPYmjAvStQKBgQDzgaOTOdHofOAepUCF\neBjALbzL01lv7aKO06A9qDT4+Soo7rkvSgQVhw0pfYQ/5UxqQAyT9msqmk63L2lA\nmEzxLNRarN0LF+Z1NSJql3611XphZu3qXnnlk4x5gI3QRN2XOc4TOvFlFt1lHL1o\nATZHG288YUuX3r4cirZAQ9Tl8wKBgQDzUWZkHc+LiEmaJEEBWcgKq8qe57w6YNUU\nh9YY6Is1uRkv/spnrHE81DaOsM+xq8DUSUoYwJ9XKWVAxI72F3VFdEdZnNuX8sc8\n7OOE8LK2VUX+sD/LkkVgS2K7ITdy4NnnoskRQjVPnf8MTZu5TxiKs6P32XA1ilLr\nvgIY/ZZZPQKBgQCXcjGCB5v9tGzPooeWezMpk0iwnCor6ugHXKd0sYEAuDb4bkDO\noIIZwXz2KRJvivUTv/IStFfCj2YVmG8ltZNlDDSmkIyJsburefiFwuMTxEnw+ktO\nUKQPnMzpZILO3YXT4CfC3g30iVv43v8OCHLxlqaALyMMuYQTzFG9dnKa8QKBgEF1\nUaV3e6FfHeXxAOf7Hlz4kH8lerb92/U1Af0benAOht8pnYw8kQ47TR4gJQ/4U90I\nhn2YPIW3Zj0BZDCCaRMxUAykrVL4hm82j5LxKjLxR+5XviHnDPD19u6+5erq4NR3\nL76L4Em2CKpnqpA03jZaU69W+N/+gYZYTLoqZqtFAoGBAIE0oJjJDIeMe5lGfETX\nvBNFRXZ/JAaMvw3iIzEExOhbcin5ma2q8ubX/bCr+7FRdCAAhLI1zwyIvMuSb6DY\nj3XDkGptMaSmleEah55WPBR6Ozl+T35pPWHRzt+vELgbQqLVm7WvRYStN5tGQ02d\nRJBnARE1vcOXYUA3ueBENTgh\n-----END PRIVATE KEY-----\n",
+  "client_email": "falabella@peppy-breaker-475305-d8.iam.gserviceaccount.com",
+  "client_id": "100386394382790481133",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/falabella%40peppy-breaker-475305-d8.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
